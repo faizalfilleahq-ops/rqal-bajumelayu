@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RQAL EXCLUSIVE | Baju Melayu Lelaki &amp; Kanak-Kanak</title>
+<meta name="description" content="RQAL EXCLUSIVE: Baju Melayu Lelaki dan Kanak-Kanak slim fit. Koleksi D'Kencana 2027 dalam 18 warna, sedondon ayah dan anak.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#101010;--gold:#C6A66B;--ivory:#F8F6F0;--em:#103D32;--line:#e4dfd3;--mute:#6b675f;--serif:"Cormorant",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;margin:0}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.kick{font-size:13px;letter-spacing:.04em;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 28px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink);transition:background .25s,color .25s}
+.btn.dark{background:var(--ink);color:var(--ivory)}
+.btn.dark:hover{background:var(--em);border-color:var(--em)}
+.btn.light{border-color:var(--ivory);color:var(--ivory)}
+.btn.light:hover{background:var(--ivory);color:var(--ink)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.btn[disabled]{opacity:.35;cursor:not-allowed}
+/* announcement */
+.ann{background:var(--em);color:var(--ivory);font-size:13px;text-align:center;padding:9px 16px;letter-spacing:.03em}
+.ann b{color:var(--gold);font-weight:500}
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(248,246,240,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px}
+.nav{display:flex;gap:26px;font-size:14px}
+.nav a{position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--ink);transition:right .3s}
+.nav a:hover::after{right:0}
+.logo{display:flex;flex-direction:column;align-items:center;gap:2px}
+.logo img{height:54px;width:auto;filter:invert(1)}
+.logo span{font-size:10px;letter-spacing:.32em}
+.icons{display:flex;justify-content:flex-end;gap:4px}
+.ic{width:44px;height:44px;display:grid;place-items:center;position:relative}
+.ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.4}
+.count{position:absolute;top:6px;right:4px;background:var(--gold);color:var(--ink);font-size:11px;min-width:17px;height:17px;border-radius:9px;display:grid;place-items:center}
+.burger{display:none}
+@media(max-width:960px){.nav{display:none}.burger{display:grid}.hd{grid-template-columns:auto 1fr auto}.logo{justify-self:center}.icons .hide-m{display:none}}
+/* search */
+.search{display:none;border-top:1px solid var(--line);padding:14px 0}
+.search.on{display:block}
+.search input{width:100%;font:16px var(--sans);padding:12px 0;border:0;border-bottom:1px solid var(--ink);background:none}
+.sres{display:flex;gap:10px;overflow-x:auto;padding-top:12px}
+.sres button{flex:none;width:110px;text-align:left;font-size:12px}
+.sres img{aspect-ratio:2/3;object-fit:cover;width:100%}
+/* hero */
+.hero{position:relative;height:min(92vh,860px);min-height:560px;color:var(--ivory);overflow:hidden;background:#3a2a1a}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;transform:scale(1.04);animation:kb 14s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,8,6,.72) 0%,rgba(10,8,6,.35) 45%,rgba(10,8,6,0) 70%),linear-gradient(0deg,rgba(10,8,6,.5),transparent 40%)}
+.hero .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(40px,8vh,90px)}
+.hero h1{font-size:clamp(48px,8vw,108px);max-width:9ch;letter-spacing:-.01em}
+.hero p{max-width:440px;font-size:17px;margin:18px 0 30px;color:#eee8dc}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.tag{display:inline-flex;gap:10px;align-items:center;font-size:13px;letter-spacing:.06em;margin-bottom:22px;color:var(--gold)}
+.tag i{width:36px;height:1px;background:var(--gold)}
+@media(max-width:700px){.hero img{object-position:38% 30%}.hero .btn{padding:0 12px;letter-spacing:.04em;font-size:13px}.hero::after{background:linear-gradient(0deg,rgba(10,8,6,.85) 0%,rgba(10,8,6,.4) 50%,rgba(10,8,6,.1))}.hero .btn{flex:1}}
+/* section */
+section{padding:clamp(64px,9vw,120px) 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:clamp(28px,4vw,48px);flex-wrap:wrap}
+.sh h2{font-size:clamp(36px,5vw,60px)}
+.sh p{max-width:460px;margin:12px 0 0;color:var(--mute)}
+.link{font-size:14px;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid;padding-bottom:3px}
+/* collections */
+.cols{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:14px}
+.col{position:relative;overflow:hidden;color:var(--ivory);display:block;background:#2b2118}
+.col img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.col:hover img{transform:scale(1.05)}
+.col::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent 45%)}
+.col div{position:absolute;left:24px;right:24px;bottom:22px;z-index:1}
+.col h3{font-size:clamp(28px,3vw,40px)}
+.col span{font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.col.big{grid-row:span 2;aspect-ratio:auto;min-height:620px}
+.col.sm{aspect-ratio:4/5}
+@media(max-width:860px){.cols{grid-template-columns:1fr 1fr}.col.big{grid-column:span 2;grid-row:auto;min-height:0;aspect-ratio:4/5}}
+@media(max-width:520px){.cols{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -16px;padding:0 16px}.col,.col.big{flex:0 0 78%;scroll-snap-align:start;aspect-ratio:3/4}}
+/* products */
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{min-height:44px;padding:0 20px;border:1px solid var(--line);font-size:14px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 16px}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 10px}}
+.card .ph{position:relative;aspect-ratio:2/3;overflow:hidden;background:#e9e4d8}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform 1s}
+.card .ph img+img{opacity:0}
+.card:hover .ph img+img{opacity:1}
+.card:hover .ph img:first-child{transform:scale(1.03)}
+.badges{position:absolute;top:10px;left:10px;display:flex;flex-direction:column;gap:5px;z-index:2;align-items:flex-start}
+.bd{font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px;background:var(--ivory)}
+.bd.g{background:var(--gold)}
+.bd.r{background:var(--ink);color:var(--ivory)}
+.wish{position:absolute;top:6px;right:6px;z-index:2;width:44px;height:44px;display:grid;place-items:center}
+.wish svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:1.4}
+.wish[aria-pressed=true] svg{fill:var(--ink)}
+.qa{position:absolute;left:10px;right:10px;bottom:10px;z-index:2;display:flex;gap:6px;transform:translateY(130%);transition:transform .35s}
+.card:hover .qa,.card:focus-within .qa{transform:none}
+.qa button{flex:1;min-height:44px;background:rgba(248,246,240,.95);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.qa button:hover{background:var(--ink);color:var(--ivory)}
+@media(hover:none){.qa{transform:none}.qa button:first-child{display:none}}
+.card h3{font:500 14px/1.4 var(--sans);margin:12px 0 2px;letter-spacing:.02em}
+.card .cl{font-size:13px;color:var(--mute)}
+.price{font-size:15px;margin-top:4px}
+.price s{color:var(--mute);margin-left:6px;font-size:13px}
+.dots{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap}
+.dots button{width:22px;height:22px;border-radius:50%;overflow:hidden;border:1px solid var(--line);padding:0}
+.dots button img{width:100%;height:100%;object-fit:cover;object-position:50% 24%;transform:scale(3.6)}
+.more{text-align:center;margin-top:44px}
+/* promo */
+.promo{background:var(--em);color:var(--ivory)}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.pg .ph{position:relative}
+.pg .ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.pg .ph .stamp{position:absolute;right:-14px;bottom:28px;background:var(--gold);color:var(--ink);padding:18px 22px;font-family:var(--serif);font-size:30px;line-height:1}
+.pg .ph .stamp small{display:block;font:13px var(--sans);margin-top:6px}
+.promo h2{font-size:clamp(44px,6vw,84px)}
+.promo h2 em{color:var(--gold)}
+.steps{list-style:none;padding:0;margin:30px 0;display:grid;gap:0;border-top:1px solid rgba(248,246,240,.2)}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:16px 0;border-bottom:1px solid rgba(248,246,240,.2)}
+.steps b{font-family:var(--serif);font-size:26px;color:var(--gold);font-weight:500;line-height:1}
+.terms{font-size:13px;color:#c9d2cc;margin-top:18px}
+.terms summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+@media(max-width:800px){.pg{grid-template-columns:1fr}.pg .ph .stamp{right:10px}}
+/* colour */
+.sw{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:12px}
+.sw button{text-align:center;font-size:12px;letter-spacing:.04em}
+.sw .o{aspect-ratio:1;border-radius:50%;overflow:hidden;border:1px solid var(--line);margin-bottom:8px;transition:transform .3s, box-shadow .3s}
+.sw .o img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(2.6)}
+.sw button:hover .o{transform:translateY(-3px)}
+.sw button[aria-pressed=true] .o{box-shadow:0 0 0 2px var(--ivory),0 0 0 3px var(--ink)}
+@media(max-width:900px){.sw{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:520px){.sw{display:flex;overflow-x:auto;gap:10px}.sw button{flex:0 0 72px}}
+/* family */
+.fam{background:#efe9dc}
+.fg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.9fr);gap:16px;align-items:start}
+.fp{position:relative}
+.fp img{aspect-ratio:2/3;object-fit:cover;width:100%}
+.fp .lab{position:absolute;top:12px;left:12px;background:var(--ivory);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px}
+.fbox{background:var(--ivory);padding:28px}
+.fbox h3{font-size:34px;margin-bottom:6px}
+.sz{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 18px}
+.sz button{min-width:48px;min-height:44px;border:1px solid var(--line);font-size:14px;padding:0 10px}
+.sz button[aria-pressed=true]{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.sz button:disabled{color:#bbb;text-decoration:line-through;cursor:not-allowed}
+.lbl{font-size:13px;display:flex;justify-content:space-between;color:var(--mute)}
+.lbl button{text-decoration:underline;color:var(--ink);min-height:32px}
+.tot{display:flex;justify-content:space-between;font-size:18px;border-top:1px solid var(--line);padding-top:14px;margin:6px 0 16px}
+.stock{font-size:13px;color:var(--em);min-height:20px;margin:-10px 0 12px}
+@media(max-width:900px){.fg{grid-template-columns:1fr 1fr}.fbox{grid-column:span 2}}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.why div{background:var(--ivory);padding:30px 26px}
+.why h3{font-size:26px;margin:16px 0 8px}
+.why p{margin:0;color:var(--mute);font-size:15px}
+.why svg{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.3}
+@media(max-width:900px){.why{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.why{grid-template-columns:1fr}}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.detail figure{margin:0;position:relative}
+.detail img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.detail figcaption{position:absolute;left:16px;bottom:14px;color:var(--ivory);font-family:var(--serif);font-size:24px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+@media(max-width:700px){.detail{grid-template-columns:1fr}}
+/* story */
+.story{background:var(--ink);color:var(--ivory)}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);align-items:center}
+.sg img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.story h2{font-size:clamp(40px,5vw,68px)}
+.story p{color:#cfc9bd;max-width:520px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);gap:28px;margin-top:34px;justify-content:start}
+.facts b{display:block;font-family:var(--serif);font-size:48px;font-weight:500;color:var(--gold);line-height:1}
+.facts span{font-size:13px;color:#a9a397}
+@media(max-width:800px){.sg{grid-template-columns:1fr}}
+/* reviews */
+.rev{border:1px dashed var(--mute);padding:28px;text-align:center;color:var(--mute);max-width:720px;margin:0 auto}
+/* footer */
+footer{background:#0b0b0b;color:#cfc9bd;padding:72px 0 110px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+footer h4{font:500 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ivory);margin:0 0 14px}
+footer a{display:block;padding:5px 0}
+footer a:hover{color:var(--gold)}
+.pay{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pay span{border:1px solid #333;padding:4px 10px;font-size:12px}
+.legal{border-top:1px solid #222;margin-top:48px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12px;color:#8a857b}
+@media(max-width:800px){.fgrid{grid-template-columns:1fr 1fr}}
+/* drawers */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;right:0;width:min(440px,100%);background:var(--ivory);z-index:70;transform:translateX(100%);transition:transform .4s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column}
+.drawer.left{right:auto;left:0;transform:translateX(-100%)}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}
+.dh h3{font-size:28px}
+.db{flex:1;overflow:auto;padding:18px 22px}
+.df{border-top:1px solid var(--line);padding:18px 22px}
+.ln{display:grid;grid-template-columns:78px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.ln img{width:78px;aspect-ratio:2/3;object-fit:cover}
+.ln h4{margin:0;font:500 14px var(--sans)}
+.ln small{color:var(--mute);display:block}
+.gift{font-size:12px;color:var(--em);margin-top:4px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);margin-top:8px}
+.qty button{width:40px;height:40px}
+.qty span{min-width:28px;text-align:center}
+.rm{font-size:12px;text-decoration:underline;margin-left:12px;color:var(--mute)}
+.code{display:flex;gap:6px;margin-bottom:14px}
+.code input{flex:1;font:16px var(--sans);padding:0 12px;min-height:46px;border:1px solid var(--line);background:#fff}
+.code button{border:1px solid var(--ink);padding:0 16px;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.sumr{display:flex;justify-content:space-between;font-size:14px;margin:4px 0}
+.sumr.t{font-size:18px;margin:10px 0 14px}
+.note{font-size:12px;color:var(--mute);margin-top:10px}
+.mnav a{display:block;font-family:var(--serif);font-size:30px;padding:10px 0;border-bottom:1px solid var(--line)}
+.rec{display:flex;gap:10px;overflow-x:auto;padding:4px 0}
+.rec button{flex:0 0 96px;text-align:left;font-size:11px}
+.rec img{aspect-ratio:2/3;object-fit:cover}
+/* modal */
+.modal{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex}
+.mbox{position:relative;background:var(--ivory);width:min(1040px,100%);max-height:92vh;overflow:auto;display:grid;grid-template-columns:1.1fr 1fr}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:#e9e4d8}
+.gal img{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:2/3;object-fit:cover;cursor:zoom-in}
+.gal.zoom img{cursor:zoom-out;transform:scale(1.8);transition:transform .3s}
+.mi{padding:34px 30px}
+.mi h2{font-size:36px;margin:6px 0 10px}
+.mi ul{padding-left:18px;color:var(--mute);font-size:14px;margin:18px 0}
+.x{position:absolute;top:8px;right:8px;width:44px;height:44px;z-index:3;font-size:26px;line-height:1;background:var(--ivory)}
+.gn{display:flex;gap:6px;padding:8px}
+.gn button{width:44px;height:44px;border:1px solid var(--line)}
+.chart img{width:100%}
+@media(max-width:760px){.mbox{grid-template-columns:1fr;max-height:100vh}.modal{padding:0;align-items:flex-end}.mi{padding:22px 18px 100px}.mi .act{position:fixed;left:0;right:0;bottom:0;background:var(--ivory);padding:12px 16px;border-top:1px solid var(--line);display:flex;gap:8px;z-index:4}.mi .act .btn{flex:1;padding:0 10px}}
+.act{display:flex;gap:8px;flex-wrap:wrap}
+.act .btn{flex:1}
+/* sticky mobile */
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--ivory);border-top:1px solid var(--line);grid-template-columns:repeat(4,1fr)}
+.mbar a,.mbar button{min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;gap:2px}
+.mbar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.4}
+@media(max-width:760px){.mbar{display:grid}}
+.wa{position:fixed;right:18px;bottom:22px;z-index:36;width:56px;height:56px;border-radius:50%;background:#1f8f4e;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.wa svg{width:28px;height:28px;fill:#fff}
+@media(max-width:760px){.wa{bottom:72px}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--ink);color:var(--ivory);padding:12px 20px;font-size:14px;z-index:90;opacity:0;transition:.3s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+.sres a{flex:none;width:110px;font-size:12px}
+.rec a{flex:0 0 96px;font-size:11px}.rec a img{aspect-ratio:2/3;object-fit:cover}
+.dots a{width:22px;height:22px;border-radius:50%;overflow:hidden;border:1px solid var(--line);display:block}
+.dots a img{width:100%;height:100%;object-fit:cover;object-position:50% 24%;transform:scale(3.6)}
+.card h3 a:hover{text-decoration:underline}
+.card .ph>a{position:absolute;inset:0}
+.sz button{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.sz button small{font-size:10px;color:var(--mute)}.sz button[aria-pressed=true] small{color:#ccc}
+#view{padding-bottom:60px}
+.crumb{font-size:13px;color:var(--mute);padding:22px 0}.crumb a{text-decoration:underline}
+.ch{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.ch h1{font-size:clamp(40px,6vw,72px)}.ch p{color:var(--mute);margin:10px 0 0}
+.sort{font-size:14px;display:flex;gap:8px;align-items:center}.sort select{font:16px var(--sans);min-height:44px;padding:0 10px;border:1px solid var(--line);background:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:18px 28px;padding:16px 0 22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:18px}
+.tb{min-height:44px;padding:0 18px;border:1px solid var(--line);display:inline-flex;align-items:center;font-size:14px}.tb[aria-current=true]{background:var(--ink);color:var(--ivory)}
+.fl{display:flex;flex-direction:column;gap:6px}.fl .sz{margin:0}
+.cdots{display:flex;flex-wrap:wrap;gap:6px}.cdots button,.cdots a{width:30px;height:30px;border-radius:50%;overflow:hidden;border:1px solid var(--line);padding:0;display:block}
+.cdots img{width:100%;height:100%;object-fit:cover;object-position:50% 24%;transform:scale(3.6)}
+.cdots [aria-pressed=true],.cdots [aria-current=true]{box-shadow:0 0 0 2px var(--ivory),0 0 0 3px var(--ink)}
+.cdots.big a{width:40px;height:40px}.cdots.big{margin:8px 0 18px}
+.pp{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.pgal{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pgal button{padding:0;cursor:zoom-in;background:#e9e4d8}.pgal button:first-child{grid-column:span 2}
+.pgal img{width:100%;aspect-ratio:2/3;object-fit:cover}.pgal button:first-child img{aspect-ratio:4/5;object-position:50% 25%}
+.pdots{display:none}
+.pinfo{position:sticky;top:96px}.pinfo h1{font-size:clamp(36px,4vw,52px);margin:12px 0 6px}
+.badges.st{position:static;flex-direction:row;flex-wrap:wrap}
+.pprice{font-size:24px;margin:14px 0 18px}
+.giftbox{background:var(--em);color:var(--ivory);padding:14px 16px;font-size:14px;margin-bottom:18px}.giftbox b{color:var(--gold);font-weight:500}
+.row2{display:flex;gap:8px;align-items:stretch}.row2 .qty{margin:0}.row2 .qty button{height:50px}.row2 .btn{flex:1}
+.wa2{display:block;margin:16px 0;font-size:14px;text-decoration:underline;color:var(--em)}
+.pinfo details{border-top:1px solid var(--line)}.pinfo details:last-child{border-bottom:1px solid var(--line)}
+.pinfo summary{min-height:52px;display:flex;align-items:center;cursor:pointer;font-weight:500;font-size:15px}
+.pinfo details p,.pinfo details ul{color:var(--mute);font-size:15px;margin:0 0 16px}
+.match{padding:60px 0}.mcard{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:center;background:#efe9dc;padding:20px}
+.mcard img{width:100%;aspect-ratio:2/3;object-fit:cover}.mcard h2{font-size:clamp(30px,4vw,44px);margin:6px 0}.mcard p{color:var(--mute)}
+.sticky{display:none}
+.zbox{grid-template-columns:1fr;width:min(820px,100%);background:#111}
+.zimg{overflow:hidden;cursor:zoom-in;max-height:84vh;display:flex;justify-content:center}.zimg img{max-height:84vh;width:auto;transition:transform .2s}
+.zimg.in{cursor:zoom-out}.zimg.in img{transform:scale(2.2)}
+.zn{display:flex;justify-content:center;align-items:center;gap:16px;color:#ddd;padding:8px}.zn button{width:44px;height:44px;color:#fff;font-size:24px}
+@media(max-width:860px){.pp{grid-template-columns:1fr}.pinfo{position:static}
+ .pgal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px}.pgal button{flex:0 0 100%;scroll-snap-align:start}.pgal button:first-child img,.pgal img{aspect-ratio:2/3}
+ .pdots{display:flex;justify-content:center;gap:6px;padding:10px}.pdots i{width:6px;height:6px;border-radius:50%;background:#ccc}.pdots i.on{background:var(--ink)}
+ .mcard{grid-template-columns:110px 1fr;gap:16px}}
+@media(max-width:760px){body:has(#sticky) .mbar{display:none}body:has(#sticky) .wa{bottom:86px}
+ .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--ivory);border-top:1px solid var(--line);padding:10px 16px;gap:12px;align-items:center}
+ .sticky div{flex:1;font-size:13px;display:flex;flex-direction:column}.sticky b{font-weight:500}.sticky .btn{min-height:46px;padding:0 20px}}
+.cobox{grid-template-columns:1fr!important;max-width:620px;padding:28px}
+.cobox h2{font-family:var(--serif,serif);font-weight:500;font-size:28px;margin:0 0 4px}
+.cof{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin:18px 0}
+.cof label{display:flex;flex-direction:column;gap:5px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.cof .w{grid-column:1/-1}
+.cof input,.cof select,.cof textarea{font:inherit;font-size:15px;text-transform:none;letter-spacing:0;color:var(--ink,#101010);border:1px solid #d9d4c7;border-radius:0;padding:11px 12px;background:#fff;width:100%;box-sizing:border-box}
+.cof textarea{min-height:70px;resize:vertical}
+.cof input:focus,.cof select:focus,.cof textarea:focus{outline:2px solid var(--gold,#C6A66B);outline-offset:0}
+.coi{border-top:1px solid #e6e1d5;border-bottom:1px solid #e6e1d5;padding:10px 0;margin-top:6px;font-size:14px}
+.coi div{display:flex;justify-content:space-between;gap:12px;padding:4px 0}
+.coerr{background:#fbeaea;color:#8a1f1f;padding:10px 12px;font-size:14px;margin:10px 0}
+.ostat{max-width:640px;margin:0 auto;padding:70px 20px 90px;text-align:center}
+.ostat h1{font-family:var(--serif,serif);font-weight:500;font-size:clamp(30px,5vw,44px);margin:10px 0}
+.ostat .ref{display:inline-block;border:1px solid var(--gold,#C6A66B);padding:8px 16px;letter-spacing:.12em;margin:10px 0 20px}
+.ostat .act{justify-content:center;display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.pol{max-width:760px;margin:0 auto;padding:60px 20px 90px}
+.pol h1{font-family:var(--serif,serif);font-weight:500;font-size:clamp(30px,5vw,44px)}
+.pol h2{font-size:17px;margin-top:28px}
+.pol p,.pol li{line-height:1.7;color:#333}
+@media(max-width:600px){.cof{grid-template-columns:1fr}.cobox{padding:20px}}
+</style>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1625826261094073');fbq('track','PageView');
+</script>
+</head>
+<body>
+<div class="ann" id="ann">Ulang Tahun ke-10 · <b>Beli 1 Percuma 1</b> untuk D'Kencana Powder Blue Dewasa · Pra-tempahan kini dibuka</div>
+<header>
+ <div class="wrap hd">
+  <button class="ic burger" id="burger" aria-label="Buka menu"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  <nav class="nav" aria-label="Utama">
+   <a href="#semua">Shop All</a>
+   <a href="#lelaki">Baju Melayu Lelaki</a>
+   <a href="#kanak-kanak">Baju Melayu Kanak-Kanak</a>
+   <a href="#koleksi">Koleksi</a>
+   <a href="#promosi">Promosi</a>
+  </nav>
+  <a class="logo" href="#top" aria-label="RQAL EXCLUSIVE"><img src="img/logo.png" alt="RQAL EXCLUSIVE"></a>
+  <div class="icons">
+   <button class="ic" id="sbtn" aria-label="Cari"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+   <button class="ic" id="cbtn" aria-label="Troli"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="count" id="cc">0</span></button>
+  </div>
+ </div>
+ <div class="search wrap" id="search"><input id="q" type="search" placeholder="Cari warna, contoh: sage, maroon, kanak-kanak" aria-label="Cari produk"><div class="sres" id="sres"></div></div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+ <img src="img/hero.webp" alt="Ayah dan anak sedondon dalam Baju Melayu D'Kencana Dark Purple" fetchpriority="high">
+ <div class="wrap">
+  <div class="tag"><i></i>Koleksi D'Kencana 2027 · Pra-tempahan</div>
+  <h1>Tradisi Bertemu Elegan.</h1>
+  <p>Discover the RQAL Exclusive Collection. Baju Melayu slim fit berkolar Cekak Musang dalam 18 warna, untuk ayah dan anak.</p>
+  <div class="row"><a class="btn gold" href="#semua">Shop Now</a><a class="btn light" href="#koleksi">Explore Collection</a></div>
+ </div>
+</section>
+
+<section id="koleksi">
+ <div class="wrap">
+  <div class="sh rv"><div><div class="kick">Shop by collection</div><h2>Koleksi D'Kencana</h2></div><a class="link" href="#semua">Lihat semua 36 produk</a></div>
+  <div class="cols rv">
+   <a class="col big" href="#keluarga"><img src="img/hero.webp" alt="Ayah dan anak dalam D'Kencana Dark Purple" loading="lazy" style="object-position:62% 50%"><div><span>18 warna sepadan</span><h3>Sedondon Ayah &amp; Anak</h3></div></a>
+   <a class="col sm" href="#lelaki"><img src="img/look1.webp" alt="D'Kencana dewasa" loading="lazy"><div><span>XS hingga 3XL · RM178</span><h3>Dewasa</h3></div></a>
+   <a class="col sm" href="#kanak-kanak"><img src="img/p/17861593_1.webp" alt="D'Kencana kanak-kanak Powder Blue" loading="lazy"><div><span>Saiz 2 hingga 14 · dari RM98</span><h3>Kanak-Kanak</h3></div></a>
+   <a class="col sm" href="#promosi"><img src="img/p/17862035_1.webp" alt="D'Kencana Powder Blue dewasa" loading="lazy"><div><span>Ulang Tahun ke-10</span><h3>Beli 1 Percuma 1</h3></div></a>
+   <a class="col sm" href="#warna"><img src="img/look2.webp" alt="D'Kencana Soft Pink" loading="lazy"><div><span>Pilih ikut warna</span><h3>18 Warna</h3></div></a>
+  </div>
+ </div>
+</section>
+
+<section id="produk" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><div><div class="kick">Best sellers</div><h2>Paling Laris</h2><p>Disusun ikut jualan sebenar 30 hari lepas. Semua dalam pra-tempahan; saiz yang habis tidak boleh dipilih.</p></div>
+   <div class="tabs" role="group" aria-label="Tapis"><button data-t="all" aria-pressed="true">Semua</button><button data-t="A" aria-pressed="false">Dewasa</button><button data-t="K" aria-pressed="false">Kanak-kanak</button></div></div>
+  <div class="grid" id="grid"></div>
+  <div class="more"><button class="btn" id="morebtn">Lihat lagi</button></div>
+ </div>
+</section>
+
+<section class="promo" id="promosi">
+ <div class="wrap pg">
+  <div class="ph rv"><img src="img/p/17862035_2.webp" alt="D'Kencana Powder Blue dewasa" loading="lazy"><div class="stamp">RM178<small>untuk 2 pasang</small></div></div>
+  <div class="rv">
+   <div class="tag"><i></i>Ulang Tahun ke-10</div>
+   <h2>Beli 1, <em>Percuma 1.</em></h2>
+   <p>Tempah D'Kencana Powder Blue edisi dewasa dan dapatkan sepasang Baju Melayu koleksi Raya 2026 secara percuma.</p>
+   <ol class="steps">
+    <li><b>1</b><span>Pilih saiz Powder Blue dewasa, XS hingga 3XL.</span></li>
+    <li><b>2</b><span>Tambah ke troli. Hadiah dicatat di bawah nama produk dalam troli dan checkout.</span></li>
+    <li><b>3</b><span>Terima satu pasang Raya 2026 percuma, saiz sama, warna rawak.</span></li>
+   </ol>
+   <div class="row" style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn gold" data-qv="17862035">Pilih saiz Powder Blue</button><a class="btn light" href="https://wa.me/601111620161" target="_blank" rel="noopener">Tanya di WhatsApp</a></div>
+   <details class="terms"><summary>Terma promosi</summary>
+    <p>Layak untuk D'Kencana 2027 Powder Blue edisi dewasa sahaja. Hadiah ikut saiz yang ditempah, warna dipilih secara rawak, daripada koleksi D'Mahkota, De'King atau D'Baginda. Pakej campuran dewasa dan kanak-kanak belum disahkan; jangan tambah produk kanak-kanak sebagai hadiah kerana ia akan dicaj. Barangan promosi tidak boleh ditukar atau dipulangkan. Tarikh pengeposan pra-tempahan belum diumumkan.</p>
+   </details>
+  </div>
+ </div>
+</section>
+
+<section id="warna">
+ <div class="wrap">
+  <div class="sh rv"><div><div class="kick">Shop by colour</div><h2>Satu potongan, 18 warna</h2><p>Setiap warna ada dalam edisi dewasa dan kanak-kanak. Pilih warna untuk padankan set keluarga.</p></div></div>
+  <div class="sw rv" id="sw"></div>
+ </div>
+</section>
+
+<section class="fam" id="keluarga">
+ <div class="wrap">
+  <div class="sh rv"><div><div class="kick">Father &amp; Son</div><h2>Sedondon Ayah &amp; Anak</h2></div><p>Pilih warna, kemudian saiz untuk ayah dan anak. Kedua-dua masuk troli sekali gus.</p></div>
+  <div class="fg rv">
+   <div class="fp"><img id="fA" alt=""><span class="lab">Ayah · RM178</span></div>
+   <div class="fp"><img id="fK" alt=""><span class="lab">Anak · dari RM98</span></div>
+   <div class="fbox">
+    <div class="kick" id="fC"></div>
+    <h3>Set D'Kencana</h3>
+    <div class="lbl"><span>Saiz ayah</span><button data-chart="A">Carta saiz</button></div>
+    <div class="sz" id="szA"></div>
+    <div class="lbl"><span>Saiz anak</span><button data-chart="K">Carta saiz</button></div>
+    <div class="sz" id="szK"></div>
+    <div class="stock" id="fS"></div>
+    <div class="tot"><span>Jumlah set</span><span id="fT"></span></div>
+    <button class="btn dark" id="fAdd" style="width:100%" disabled>Pilih kedua-dua saiz</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="kenapa">
+ <div class="wrap">
+  <div class="sh rv"><div><div class="kick">Why RQAL</div><h2>Dibuat untuk dipakai sepanjang hari raya</h2></div></div>
+  <div class="why rv">
+   <div><svg viewBox="0 0 32 32"><path d="M6 26c4-10 16-10 20 0M10 8h12l2 6H8z"/></svg><h3>Cotton Spandex</h3><p>Fabrik meregang dengan potongan slim fit, zip tersembunyi di sisi dan lengan, seluar berpinggang getah.</p></div>
+   <div><svg viewBox="0 0 32 32"><path d="M16 4l4 8-4 16-4-16z"/><path d="M12 12h8"/></svg><h3>Signature Diamond</h3><p>Lima butang Signature Diamond dan set rantai signature dengan pin. Edisi dewasa disertakan garment bag.</p></div>
+   <div><svg viewBox="0 0 32 32"><rect x="3" y="9" width="17" height="13"/><path d="M20 13h5l4 5v4h-9"/><circle cx="9" cy="24" r="2.5"/><circle cx="24" cy="24" r="2.5"/></svg><h3>Penghantaran J&amp;T</h3><p>Semenanjung RM10, Sabah dan Sarawak RM15 untuk 1 hingga 3 pasang. Lebih 3 pasang: RM20 dan RM30. Lembah Klang biasanya 2 hingga 3 hari bekerja.</p></div>
+   <div><svg viewBox="0 0 32 32"><rect x="4" y="8" width="24" height="16" rx="2"/><path d="M4 13h24"/></svg><h3>Bayar cara anda</h3><p>FPX, kad debit atau kredit dan e-dompet, diproses dengan selamat oleh CHIP. Bantuan terus di WhatsApp.</p></div>
+  </div>
+  <div class="detail rv">
+   <figure><img src="img/detail.webp" alt="Kolar Cekak Musang dan butang D'Kencana" loading="lazy"><figcaption>Kolar Cekak Musang</figcaption></figure>
+   <figure><img src="img/detailA.webp" alt="Perincian D'Kencana Olive Green" loading="lazy" style="object-position:50% 30%"><figcaption>Potongan slim fit</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="ulasan" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh"><div><div class="kick">Customer reviews</div><h2>Kata pelanggan</h2></div></div>
+  <div class="rev">Laman sedia ada belum memaparkan ulasan pelanggan, jadi bahagian ini kosong dalam pratonton. Ia akan memaparkan ulasan sebenar dari EasyStore atau Google sebaik sahaja anda kongsikan sumbernya.</div>
+ </div>
+</section>
+
+<section class="story" id="kisah">
+ <div class="wrap sg">
+  <img src="img/look1.webp" alt="Model dalam D'Kencana" loading="lazy" class="rv">
+  <div class="rv">
+   <div class="tag"><i></i>Kisah kami</div>
+   <h2>RQAL EXCLUSIVE</h2>
+   <p>Sepuluh tahun RQAL EXCLUSIVE. Bermula dengan kedai utama di Bangi Sentral, kami terus berkembang setiap tahun, dan hari ini gudang serta bilik pameran kami di Gombak, Selangor, menghantar ke seluruh Malaysia.</p>
+   <p>D'Kencana 2027 meneruskan apa yang kami percaya: Baju Melayu yang menghormati tradisi, dengan potongan moden yang selesa dan rupa yang tersusun untuk ayah dan anak.</p>
+   <div class="facts"><div><b>10</b><span>Tahun RQAL EXCLUSIVE</span></div><div><b>18</b><span>Warna D'Kencana</span></div><div><b>2</b><span>Edisi, ayah &amp; anak</span></div></div>
+  </div>
+ </div>
+</section>
+</main>
+<div id="view" hidden></div>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><img src="img/logo.png" alt="RQAL EXCLUSIVE" style="height:44px;width:auto;margin-bottom:16px"><p>RQAL Empire Sdn. Bhd.<br>Gudang &amp; Bilik Pameran<br>Lot 449-23, Jalan Kerdas, Batu 6<br>53100 Gombak, Selangor</p></div>
+   <div><h4>Beli</h4><a href="#lelaki">Baju Melayu Lelaki</a><a href="#kanak-kanak">Baju Melayu Kanak-Kanak</a><a href="#keluarga">Sedondon Ayah &amp; Anak</a><a href="#promosi">Promosi</a></div>
+   <div><h4>Bantuan</h4><a href="#penghantaran">Polisi penghantaran</a><a href="#pemulangan">Pemulangan &amp; pertukaran</a><a href="#privasi">Polisi privasi</a><a href="#terma">Terma &amp; syarat</a><a href="#" data-chart="A">Carta saiz</a></div>
+   <div><h4>Hubungi</h4><a href="https://wa.me/601111620161" target="_blank" rel="noopener">WhatsApp +60 11-1162 0161</a><a href="mailto:rqalexclusivehq@gmail.com">rqalexclusivehq@gmail.com</a><h4 style="margin-top:22px">Pembayaran</h4><div class="pay"><span>FPX</span><span>Kad debit/kredit</span><span>E-dompet</span></div></div>
+  </div>
+  <div class="legal"><span>© RQAL EXCLUSIVE. Hak cipta terpelihara.</span><span>Pembayaran selamat melalui CHIP</span></div>
+ </div>
+</footer>
+
+<nav class="mbar" aria-label="Navigasi mudah alih">
+ <a href="#top"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9H4z"/></svg>Utama</a>
+ <a href="#semua"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg>Kedai</a>
+ <button id="msbtn"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>Cari</button>
+ <button id="mcbtn"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Troli</button>
+</nav>
+<a class="wa" href="https://wa.me/601111620161" target="_blank" rel="noopener" aria-label="WhatsApp admin"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer left" id="menu" aria-label="Menu">
+ <div class="dh"><h3>Menu</h3><button class="ic" data-close aria-label="Tutup">✕</button></div>
+ <div class="db mnav"><a href="#semua">Shop All</a><a href="#lelaki">Baju Melayu Lelaki</a><a href="#kanak-kanak">Baju Melayu Kanak-Kanak</a><a href="#koleksi">Koleksi</a><a href="#promosi">Promosi</a><a href="#keluarga">Ayah &amp; Anak</a><a href="#penghantaran">Penghantaran &amp; pemulangan</a></div>
+</aside>
+<aside class="drawer" id="cart" aria-label="Troli">
+ <div class="dh"><h3>Troli</h3><button class="ic" data-close aria-label="Tutup">✕</button></div>
+ <div class="db" id="cl"></div>
+ <div class="df" id="cf"></div>
+</aside>
+<div class="modal" id="qv" role="dialog" aria-modal="true" aria-label="Paparan pantas"><div class="mbox" id="qvb"></div></div>
+<div class="modal" id="ch" role="dialog" aria-modal="true" aria-label="Carta saiz"><div class="mbox chart" style="grid-template-columns:1fr;max-width:560px" id="chb"></div></div>
+<div class="modal" id="zm" role="dialog" aria-modal="true" aria-label="Zum foto"><div class="mbox zbox" id="zb"></div></div>
+<div class="modal" id="co" role="dialog" aria-modal="true" aria-label="Checkout"><div class="mbox cobox" id="cob"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const P=[{"id":17862035,"ed":"A","color":"POWDER BLUE","handle":"-pre-order-baju-melayu-d-kencana-baby-blue-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":4,"S":5,"M":5,"L":4,"XL":5,"2XL":5,"3XL":5},"vid":{"XS":82657929,"S":82657930,"M":82657931,"L":82657932,"XL":82657933,"2XL":82657934,"3XL":82657935},"n":5,"from":178},{"id":17862030,"ed":"A","color":"PURPLE LILAC","handle":"-pre-order-baju-melayu-d-kencana-purple-lilac-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":20,"S":20,"M":20,"L":19,"XL":20,"2XL":18,"3XL":20},"vid":{"XS":82657889,"S":82657890,"M":82657891,"L":82657892,"XL":82657893,"2XL":82657894,"3XL":82657895},"n":5,"from":178},{"id":17861972,"ed":"A","color":"BANANA YELLOW","handle":"-pre-order-baju-melayu-d-kencana-banana-yellow-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":15,"S":19,"M":18,"L":17,"XL":17,"2XL":19,"3XL":20},"vid":{"XS":82657743,"S":82657744,"M":82657745,"L":82657746,"XL":82657747,"2XL":82657748,"3XL":82657749},"n":5,"from":178},{"id":17861898,"ed":"A","color":"CREAM CHAMPAGNE","handle":"-pre-order-baju-melayu-d-kencana-cream-champagne-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":19,"S":19,"M":20,"L":20,"XL":16,"2XL":20,"3XL":20},"vid":{"XS":82657506,"S":82657507,"M":82657508,"L":82657509,"XL":82657510,"2XL":82657511,"3XL":82657512},"n":5,"from":178},{"id":17861721,"ed":"A","color":"SOFT PINK","handle":"-pre-order-baju-melayu-d-kencana-soft-pink-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":5,"S":5,"M":5,"L":5,"XL":5,"2XL":5,"3XL":5},"vid":{"XS":82656781,"S":82656782,"M":82656783,"L":82656784,"XL":82656785,"2XL":82656786,"3XL":82656787},"n":5,"from":178},{"id":17861694,"ed":"A","color":"DARK PURPLE","handle":"-pre-order-baju-melayu-d-kencana-dark-purple-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":19,"S":18,"M":16,"L":18,"XL":19,"2XL":17,"3XL":20},"vid":{"XS":82656683,"S":82656684,"M":82656685,"L":82656686,"XL":82656687,"2XL":82656688,"3XL":82656689},"n":5,"from":178},{"id":17861681,"ed":"A","color":"FUSHIA PINK","handle":"-pre-order-baju-melayu-d-kencana-fushia-pink-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":20,"S":19,"M":18,"L":20,"XL":20,"2XL":18,"3XL":20},"vid":{"XS":82656634,"S":82656635,"M":82656636,"L":82928035,"XL":82928036,"2XL":82928042,"3XL":82928043},"n":5,"from":178},{"id":17861674,"ed":"A","color":"GREY","handle":"-pre-order-baju-melayu-d-kencana-grey-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":19,"S":19,"M":20,"L":20,"XL":20,"2XL":20,"3XL":20},"vid":{"XS":82656594,"S":82656595,"M":82656596,"L":82656597,"XL":82656598,"2XL":82656599,"3XL":82656600},"n":5,"from":178},{"id":17861665,"ed":"A","color":"OLIVE GREEN","handle":"-pre-order-baju-melayu-d-kencana-olive-green-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":18,"S":13,"M":8,"L":12,"XL":8,"2XL":17,"3XL":16},"vid":{"XS":82656533,"S":82656534,"M":82656535,"L":82656536,"XL":82656537,"2XL":82656538,"3XL":82656539},"n":6,"from":178},{"id":17861659,"ed":"A","color":"MAROON","handle":"-pre-order-baju-melayu-d-kencana-maroon-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":19,"S":20,"M":20,"L":16,"XL":20,"2XL":19,"3XL":19},"vid":{"XS":82656502,"S":82656503,"M":82656504,"L":82656505,"XL":82656506,"2XL":82656507,"3XL":82656508},"n":6,"from":178},{"id":17861651,"ed":"A","color":"MOHAGANY DARK BROWN","handle":"-pre-order-baju-melayu-d-kencana-mohagany-dark-brown-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":20,"S":18,"M":14,"L":11,"XL":19,"2XL":18,"3XL":20},"vid":{"XS":82656458,"S":82656459,"M":82656460,"L":82656461,"XL":82656462,"2XL":82656463,"3XL":82656464},"n":5,"from":178},{"id":17861643,"ed":"A","color":"SAGE GREEN","handle":"-pre-order-baju-melayu-d-kencana-sage-green-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":20,"S":19,"M":15,"L":16,"XL":20,"2XL":20,"3XL":20},"vid":{"XS":82656406,"S":82656407,"M":82656408,"L":82656409,"XL":82656410,"2XL":82656411,"3XL":82656412},"n":6,"from":178},{"id":17861632,"ed":"A","color":"NAVY BLUE","handle":"-pre-order-baju-melayu-d-kencana-navy-blue-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":18,"S":18,"M":17,"L":18,"XL":19,"2XL":20,"3XL":20},"vid":{"XS":82656316,"S":82656317,"M":82656318,"L":82656319,"XL":82656320,"2XL":82656321,"3XL":82656322},"n":6,"from":178},{"id":17861628,"ed":"A","color":"BURGUNDY","handle":"-pre-order-baju-melayu-d-kencana-burgundy-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":17,"S":15,"M":8,"L":11,"XL":8,"2XL":17,"3XL":20},"vid":{"XS":82656278,"S":82656279,"M":82656280,"L":82656281,"XL":82656282,"2XL":82656283,"3XL":82656284},"n":4,"from":178},{"id":17861625,"ed":"A","color":"TEAL BLUE","handle":"-pre-order-baju-melayu-d-kencana-teal-blue-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":20,"S":19,"M":19,"L":18,"XL":19,"2XL":20,"3XL":20},"vid":{"XS":82656257,"S":82656258,"M":82656259,"L":82656260,"XL":82656261,"2XL":82656262,"3XL":82656263},"n":6,"from":178},{"id":17861621,"ed":"A","color":"RICH BROWN","handle":"-pre-order-baju-melayu-d-kencana-rich-brown-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":20,"S":19,"M":16,"L":17,"XL":13,"2XL":17,"3XL":20},"vid":{"XS":82656236,"S":82656237,"M":82656238,"L":82656239,"XL":82656240,"2XL":82656241,"3XL":82656242},"n":5,"from":178},{"id":17861616,"ed":"A","color":"ASH BLUE","handle":"-pre-order-baju-melayu-d-kencana-ash-blue-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":20,"S":19,"M":18,"L":20,"XL":18,"2XL":20,"3XL":20},"vid":{"XS":82656208,"S":82656209,"M":82656210,"L":82656211,"XL":82656212,"2XL":82656213,"3XL":82656214},"n":5,"from":178},{"id":17861611,"ed":"A","color":"BLACK","handle":"-pre-order-baju-melayu-d-mahkota-black-adult-edition","price":{"XS":178,"S":178,"M":178,"L":178,"XL":178,"2XL":178,"3XL":178},"stock":{"XS":18,"S":20,"M":20,"L":20,"XL":19,"2XL":20,"3XL":20},"vid":{"XS":82656133,"S":82656134,"M":82656135,"L":82656136,"XL":82656137,"2XL":82656138,"3XL":82656139},"n":6,"from":178},{"id":17861593,"ed":"K","color":"POWDER BLUE","handle":"-pre-order-baju-melayu-d-kencana-baby-blue-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":10,"4":6,"6":8,"8":6,"10":10,"12":10,"14":10},"vid":{"2":82656019,"4":82656020,"6":82656021,"8":82656022,"10":82656023,"12":82656024,"14":82656025},"n":5,"from":98},{"id":17861589,"ed":"K","color":"PURPLE LILAC","handle":"-pre-order-baju-melayu-d-kencana-purple-lilac-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":8,"4":10,"6":7,"8":10,"10":9,"12":10,"14":10},"vid":{"2":82655971,"4":82655972,"6":82655973,"8":82655974,"10":82655975,"12":82655976,"14":82655977},"n":5,"from":98},{"id":17861584,"ed":"K","color":"BANANA YELLOW","handle":"-pre-order-baju-melayu-d-kencana-banana-yellow-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":9,"4":10,"6":10,"8":9,"10":8,"12":9,"14":6},"vid":{"2":82655914,"4":82655915,"6":82655916,"8":82655917,"10":82655918,"12":82655919,"14":82655920},"n":5,"from":98},{"id":17861576,"ed":"K","color":"CREAM CHAMPAGNE","handle":"-pre-order-baju-melayu-d-kencana-cream-champagne-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":10,"4":10,"6":10,"8":10,"10":10,"12":9,"14":9},"vid":{"2":82655883,"4":82655884,"6":82655885,"8":82655886,"10":82655887,"12":82655888,"14":82655889},"n":4,"from":98},{"id":17861575,"ed":"K","color":"SOFT PINK","handle":"-pre-order-baju-melayu-d-kencana-soft-pink-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":10,"4":10,"6":9,"8":9,"10":10,"12":9,"14":10},"vid":{"2":82655864,"4":82655865,"6":82655866,"8":82655867,"10":82655868,"12":82655869,"14":82655870},"n":5,"from":98},{"id":17861567,"ed":"K","color":"DARK PURPLE","handle":"-pre-order-baju-melayu-d-kencana-dark-purple-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":10,"4":9,"6":9,"8":5,"10":5,"12":6,"14":9},"vid":{"2":82655827,"4":82655828,"6":82655829,"8":82655830,"10":82655831,"12":82655832,"14":82655833},"n":5,"from":98},{"id":17861565,"ed":"K","color":"FUSHIA PINK","handle":"-pre-order-baju-melayu-d-kencana-fushia-pink-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":9,"4":10,"6":8,"8":9,"10":10,"12":8,"14":9},"vid":{"2":82655814,"4":82655815,"6":82655816,"8":82655817,"10":82655818,"12":82655819,"14":82655820},"n":5,"from":98},{"id":17861558,"ed":"K","color":"GREY","handle":"-pre-order-baju-melayu-d-kencana-grey-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":9,"4":10,"6":10,"8":10,"10":10,"12":10,"14":9},"vid":{"2":82655753,"4":82655754,"6":82655755,"8":82655756,"10":82655757,"12":82655758,"14":82655759},"n":5,"from":98},{"id":17861553,"ed":"K","color":"OLIVE GREEN","handle":"-pre-order-baju-melayu-d-kencana-olive-green-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":8,"4":6,"6":5,"8":3,"10":4,"12":6,"14":10},"vid":{"2":82655722,"4":82655723,"6":82655724,"8":82655725,"10":82655726,"12":82655727,"14":82655728},"n":5,"from":98},{"id":17861549,"ed":"K","color":"MAROON","handle":"-pre-order-baju-melayu-d-kencana-maroon-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":6,"4":10,"6":10,"8":10,"10":10,"12":10,"14":10},"vid":{"2":82655712,"4":82655713,"6":82655714,"8":82655715,"10":82655716,"12":82655717,"14":82655718},"n":4,"from":98},{"id":17861543,"ed":"K","color":"MOHAGANY DARK BROWN","handle":"-pre-order-baju-melayu-d-kencana-mohagany-dark-brown-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":10,"4":10,"6":7,"8":10,"10":9,"12":9,"14":8},"vid":{"2":82655683,"4":82655684,"6":82655685,"8":82655686,"10":82655687,"12":82655688,"14":82655689},"n":5,"from":98},{"id":17861537,"ed":"K","color":"SAGE GREEN","handle":"-pre-order-baju-melayu-d-kencana-sage-green-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":10,"4":9,"6":10,"8":9,"10":9,"12":9,"14":10},"vid":{"2":82655662,"4":82655663,"6":82655664,"8":82655665,"10":82655666,"12":82655667,"14":82655668},"n":5,"from":98},{"id":17861535,"ed":"K","color":"NAVY BLUE","handle":"-pre-order-baju-melayu-d-kencana-navy-blue-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":9,"4":10,"6":9,"8":8,"10":10,"12":10,"14":9},"vid":{"2":82655654,"4":82655655,"6":82655656,"8":82655657,"10":82655658,"12":82655659,"14":82655660},"n":6,"from":98},{"id":17861526,"ed":"K","color":"BURGUNDY","handle":"-pre-order-baju-melayu-d-kencana-burgundy-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":9,"4":6,"6":8,"8":4,"10":7,"12":7,"14":9},"vid":{"2":82655583,"4":82655584,"6":82655585,"8":82655586,"10":82655587,"12":82655588,"14":82655589},"n":4,"from":98},{"id":17861524,"ed":"K","color":"TEAL BLUE","handle":"-pre-order-baju-melayu-d-kencana-teal-blue-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":9,"4":10,"6":9,"8":9,"10":10,"12":8,"14":10},"vid":{"2":82655574,"4":82655575,"6":82655576,"8":82655577,"10":82655578,"12":82655579,"14":82655580},"n":6,"from":98},{"id":17861515,"ed":"K","color":"RICH BROWN","handle":"-pre-order-baju-melayu-d-kencana-rich-brown-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":8,"4":6,"6":10,"8":4,"10":10,"12":9,"14":8},"vid":{"2":82655531,"4":82655532,"6":82655533,"8":82655534,"10":82931445,"12":82655536,"14":82655537},"n":6,"from":98},{"id":17861484,"ed":"K","color":"ASH BLUE","handle":"-pre-order-baju-melayu-d-kencana-ash-blue-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":10,"4":9,"6":10,"8":8,"10":10,"12":9,"14":10},"vid":{"2":82655425,"4":82655426,"6":82655427,"8":82655428,"10":82655429,"12":82655430,"14":82655431},"n":5,"from":98},{"id":17861469,"ed":"K","color":"BLACK","handle":"-pre-order-baju-melayu-d-kencana-black-kids-edition","price":{"2":98,"4":98,"6":118,"8":118,"10":138,"12":138,"14":148},"stock":{"2":10,"4":10,"6":9,"8":9,"10":10,"12":10,"14":10},"vid":{"2":82655389,"4":82655390,"6":82655391,"8":82655392,"10":82655393,"12":82655394,"14":82655395},"n":6,"from":98}];
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const SITE='https://bajumelayu.rqalexclusive.my';
+const API='https://spyrvkmxvbgkadogshhw.supabase.co/functions/v1/rqal-shop';
+const WA='https://wa.me/601111620161';
+const tc=s=>s.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
+const img=(p,n)=>`img/p/${p.id}_${n}.webp`;
+const gimg=(p,n)=>`img/g/${p.id}_${n}.webp`;
+const byId=id=>P.find(p=>p.id==id);
+const pair=(p,ed)=>P.find(x=>x.color===p.color&&x.ed===ed);
+const other=p=>pair(p,p.ed==='A'?'K':'A');
+const B1F1=17862035;
+const BEST=[17861665,17861628,17861651,17861621,17861553,17861694,17861567,17861972,17861526,17861643];
+const rank=p=>{const i=BEST.indexOf(p.id);return i<0?99:i};
+const pr=(p,s)=>s?p.price[s]:p.from;
+const varies=p=>new Set(Object.values(p.price)).size>1;
+const money=n=>'RM'+n;
+const priceTxt=p=>(varies(p)?'Dari ':'')+money(p.from);
+let filter='all',shown=8,cart=[],wish=new Set();
+try{cart=JSON.parse(localStorage.getItem('rq_cart2')||'[]');wish=new Set(JSON.parse(localStorage.getItem('rq_wish')||'[]'))}catch(e){}
+cart=cart.filter(l=>byId(l.id)&&byId(l.id).stock[l.size]>0);
+const save=()=>{try{localStorage.setItem('rq_cart2',JSON.stringify(cart));localStorage.setItem('rq_wish',JSON.stringify([...wish]))}catch(e){}};
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)};
+const name=p=>`D'Kencana ${tc(p.color)}`;
+const ed=p=>p.ed==='A'?'Dewasa':'Kanak-kanak';
+const SPEC=p=>['Cotton Spandex yang meregang','Potongan slim fit, kolar Cekak Musang, satu poket','Zip tersembunyi di sisi dan lengan','Seluar panjang slim fit berpinggang getah','5 butang Signature Diamond dan rantai signature dengan pin',...(p.ed==='A'?['Garment bag disertakan']:[])];
+function badges(p){let b=['<span class="bd">Pra-tempahan</span>'];if(rank(p)<10)b.unshift('<span class="bd r">Terlaris #'+(rank(p)+1)+'</span>');if(p.id===B1F1)b.unshift('<span class="bd g">Beli 1 Percuma 1</span>');const low=Object.values(p.stock).filter(q=>q>0&&q<=5).length;if(low>=3)b.push('<span class="bd">Stok terhad</span>');return b.join('')}
+function card(p){const o=other(p);return `<article class="card"><div class="ph"><a href="#p-${p.id}" aria-label="${name(p)} ${ed(p)}"><img src="${img(p,1)}" alt="${name(p)} ${ed(p)}" loading="lazy"><img src="${img(p,2)}" alt="" loading="lazy"></a><div class="badges">${badges(p)}</div><button class="wish" data-w="${p.id}" aria-pressed="${wish.has(p.id)}" aria-label="Senarai hajat"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button><div class="qa"><button data-qv="${p.id}">Quick view</button><button data-qa="${p.id}">+ Tambah</button></div></div><h3><a href="#p-${p.id}">${name(p)}</a></h3><div class="cl">${ed(p)} · ${tc(p.color)}</div><div class="price">${priceTxt(p)}</div><div class="dots"><a href="#p-${o.id}" aria-label="Edisi ${ed(o)}" title="Edisi ${ed(o)}"><img src="${img(o,1)}" alt=""></a></div></article>`}
+const sorted=L=>[...L].sort((a,b)=>rank(a)-rank(b)||(a.ed>b.ed?1:-1));
+function grid(){const L=sorted(P.filter(p=>filter==='all'||p.ed===filter));$('#grid').innerHTML=L.slice(0,shown).map(card).join('');$('#morebtn').style.display=shown>=L.length?'none':'';$('#morebtn').textContent=`Lihat lagi (${L.length-shown})`;$$('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===filter))}
+function sizes(p,sel,attr){return Object.entries(p.stock).map(([s,q])=>`<button ${attr}="${s}" ${q<=0?'disabled':''} aria-pressed="${s===sel}">${s}${varies(p)?`<small>${money(p.price[s])}</small>`:''}</button>`).join('')}
+function stockMsg(p,s){if(!s)return '';const q=p.stock[s];return q<=5?`Tinggal ${q} sahaja dalam saiz ${s}`:'Ada stok untuk pra-tempahan'}
+/* quick view */
+function qv(id){const p=byId(id);let sel=null,qty=1;const o=other(p);
+ const render=()=>{$('#qvb').innerHTML=`<button class="x" data-close aria-label="Tutup">×</button><div><div class="gal" id="gal">${Array.from({length:Math.min(p.n,4)},(_,i)=>`<img src="${gimg(p,i+1)}" alt="${name(p)} foto ${i+1}">`).join('')}</div><div class="gn"><button data-g="-1" aria-label="Sebelum">‹</button><button data-g="1" aria-label="Seterusnya">›</button><a class="link" style="align-self:center;margin-left:auto;margin-right:8px" href="#p-${p.id}" data-close>Halaman penuh</a></div></div><div class="mi"><div class="kick">${ed(p)} · Pra-tempahan</div><h2>${name(p)}</h2><div class="price" style="font-size:20px">${sel?money(pr(p,sel)):priceTxt(p)}</div>${p.id===B1F1?'<p class="gift">Percuma 1 pasang Raya 2026, saiz sama, warna rawak.</p>':''}<div class="lbl" style="margin-top:18px"><span>Saiz ${sel?': '+sel:''}</span><button data-chart="${p.ed}">Carta saiz</button></div><div class="sz">${sizes(p,sel,'data-s')}</div><div class="stock">${stockMsg(p,sel)}</div><div class="lbl"><span>Kuantiti</span></div><div class="qty" style="margin:6px 0 18px"><button data-q="-1" aria-label="Kurang">−</button><span>${qty}</span><button data-q="1" aria-label="Tambah">+</button></div><div class="act"><button class="btn dark" data-add ${sel?'':'disabled'}>${sel?'Tambah ke troli':'Pilih saiz'}</button><button class="btn" data-buy ${sel?'':'disabled'}>Beli sekarang</button></div><ul>${SPEC(p).map(s=>`<li>${s}</li>`).join('')}</ul><div class="lbl"><span>Padankan dengan</span></div><div class="rec"><a href="#p-${o.id}" data-close><img src="${img(o,1)}" alt="">${name(o)} · ${ed(o)} · ${priceTxt(o)}</a></div></div>`;
+ $('#qvb').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{sel=b.dataset.s;qty=Math.min(qty,p.stock[sel]);render()});
+ $('#qvb').querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{qty=Math.max(1,Math.min(qty+ +b.dataset.q,sel?p.stock[sel]:9));render()});
+ $('#qvb').querySelector('[data-add]').onclick=()=>{add(p.id,sel,qty);};
+ $('#qvb').querySelector('[data-buy]').onclick=()=>{if(add(p.id,sel,qty,true))checkout()};
+ const g=$('#gal');$('#qvb').querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>g.scrollBy({left:g.clientWidth*b.dataset.g,behavior:'smooth'}));g.onclick=e=>{if(e.target.tagName==='IMG')zoom(p,[...g.children].indexOf(e.target)+1)}};
+ render();open('#qv')}
+/* cart */
+function add(id,size,qty=1,quiet){const p=byId(id);if(!size||!(p.stock[size]>0)){toast('Saiz ini tidak tersedia');return false}const l=cart.find(x=>x.id==id&&x.size===size);const n=(l?l.qty:0)+qty;if(n>p.stock[size]){toast(`Stok saiz ${size} tinggal ${p.stock[size]}`);return false}l?l.qty=n:cart.push({id,size,qty});save();drawCart();px('AddToCart',{value:pr(p,size)*qty,currency:'MYR',content_ids:[String(p.id)],content_type:'product',content_name:name(p)+' '+ed(p)});if(!quiet){toast(`${name(p)} (${size}) ditambah`);open('#cart')}return true}
+function drawCart(){const n=cart.reduce((a,l)=>a+l.qty,0);$('#cc').textContent=n;
+ if(!cart.length){$('#cl').innerHTML='<p style="color:var(--mute)">Troli anda kosong.</p><a class="btn dark" href="#semua" data-close>Mula membeli</a>';$('#cf').innerHTML='';return}
+ $('#cl').innerHTML=cart.map((l,i)=>{const p=byId(l.id);return `<div class="ln"><img src="${img(p,1)}" alt=""><div><h4><a href="#p-${p.id}" data-close>${name(p)}</a></h4><small>${ed(p)} · Saiz ${l.size} · ${money(pr(p,l.size))}</small>${p.id===B1F1?'<div class="gift">Hadiah: 1 pasang Raya 2026 percuma, saiz '+l.size+', warna rawak</div>':''}<div><span class="qty"><button data-cq="${i}" data-d="-1" aria-label="Kurang">−</button><span>${l.qty}</span><button data-cq="${i}" data-d="1" aria-label="Tambah">+</button></span><button class="rm" data-rm="${i}">Buang</button></div></div></div>`}).join('')+recs();
+ const sub=cart.reduce((a,l)=>a+pr(byId(l.id),l.size)*l.qty,0);const gifts=cart.filter(l=>l.id===B1F1).reduce((a,l)=>a+l.qty,0);
+ $('#cf').innerHTML=`<div class="sumr"><span>Subjumlah</span><span>${money(sub.toFixed(2))}</span></div>${gifts?`<div class="sumr" style="color:var(--em)"><span>Beli 1 Percuma 1</span><span>+${gifts} pasang percuma</span></div>`:''}<div class="sumr"><span>Penghantaran</span><span>${n>3?'RM20 / RM30 Sabah &amp; Sarawak':'RM10 / RM15 Sabah &amp; Sarawak'}</span></div><div class="sumr t"><span>Subjumlah</span><span>${money(sub.toFixed(2))}</span></div><button class="btn dark" style="width:100%" id="gochk">Checkout</button><p class="note">Bayar dengan FPX, kad atau e-dompet melalui CHIP.</p>`;
+ $('#gochk').onclick=checkout}
+function recs(){const have=new Set(cart.map(l=>l.id));const r=cart.map(l=>other(byId(l.id))).filter(p=>p&&!have.has(p.id)).slice(0,4);return r.length?`<div class="lbl" style="margin-top:20px"><span>Lengkapkan set sedondon</span></div><div class="rec">${r.map(p=>`<a href="#p-${p.id}" data-close><img src="${img(p,1)}" alt="">${name(p)} · ${ed(p)}</a>`).join('')}</div>`:''}
+/* family */
+let fc='OLIVE GREEN',fa=null,fk=null;
+function fam(){const A=P.find(p=>p.ed==='A'&&p.color===fc),K=P.find(p=>p.ed==='K'&&p.color===fc);$('#fA').src=img(A,1);$('#fA').alt=name(A)+' dewasa';$('#fK').src=img(K,1);$('#fK').alt=name(K)+' kanak-kanak';$('#fC').textContent=tc(fc);$('#szA').innerHTML=sizes(A,fa,'data-fa');$('#szK').innerHTML=sizes(K,fk,'data-fk');
+ $('#fS').textContent=[fa&&A.stock[fa]<=5?`ayah ${fa}: tinggal ${A.stock[fa]}`:'',fk&&K.stock[fk]<=5?`anak ${fk}: tinggal ${K.stock[fk]}`:''].filter(Boolean).join(' · ');
+ $('#fT').textContent=fa&&fk?money(A.price[fa]+K.price[fk]):`Dari ${money(A.from+K.from)}`;
+ const b=$('#fAdd');b.disabled=!(fa&&fk);b.textContent=fa&&fk?'Tambah set ke troli':'Pilih kedua-dua saiz';
+ $$('#szA [data-fa]').forEach(x=>x.onclick=()=>{fa=x.dataset.fa;fam()});$$('#szK [data-fk]').forEach(x=>x.onclick=()=>{fk=x.dataset.fk;fam()});
+ b.onclick=()=>{if(add(A.id,fa,1,true)&&add(K.id,fk,1,true)){toast('Set sedondon ditambah');open('#cart')}};$$('#sw button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===fc))}
+$('#sw').innerHTML=P.filter(p=>p.ed==='A').map(p=>`<button data-c="${p.color}" aria-pressed="false"><div class="o"><img src="${img(p,1)}" alt="" loading="lazy"></div>${tc(p.color)}</button>`).join('');
+$$('#sw button').forEach(b=>b.onclick=()=>{fc=b.dataset.c;fa=fk=null;fam();$('#keluarga').scrollIntoView({behavior:'smooth'})});
+/* overlays */
+let last=null;
+function open(s){last=document.activeElement;$$('.drawer.on,.modal.on').forEach(e=>e.classList.remove('on'));$(s).classList.add('on');$('#scrim').classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>$(s).querySelector('button,a,input')?.focus(),50)}
+function close(){$$('.drawer.on,.modal.on').forEach(e=>e.classList.remove('on'));$('#scrim').classList.remove('on');document.body.style.overflow='';last?.focus?.()}
+function chart(e){$('#chb').innerHTML=`<button class="x" data-close aria-label="Tutup">×</button><img src="img/chart${e}.webp" alt="Carta saiz D'Kencana ${e==='A'?'dewasa':'kanak-kanak'}"><div style="padding:18px 22px;font-size:14px;color:var(--mute)">Ukur dalam inci. Lilit pita di bahagian dada paling lebar dan di paras pinggang. Ukur bahu dari hujung ke hujung, kemudian panjang baju dari bahu ke bawah. Ukuran berbeza daripada batch sebelum ini. Ragu-ragu? <a href="${WA}" target="_blank" rel="noopener" style="text-decoration:underline">Tanya di WhatsApp</a>.</div>`;open('#ch')}
+let zp=null,zi=1;
+function zoom(p,i){zp=p;zi=i;const r=()=>{$('#zb').innerHTML=`<button class="x" data-close aria-label="Tutup">×</button><div class="zimg" id="zimg"><img src="${gimg(p,zi)}" alt="${name(p)} foto ${zi}"></div><div class="zn"><button data-z="-1" aria-label="Sebelum">‹</button><span>${zi} / ${p.n}</span><button data-z="1" aria-label="Seterusnya">›</button></div>`;const z=$('#zimg'),im=z.firstChild;z.onmousemove=e=>{const b=z.getBoundingClientRect();im.style.transformOrigin=`${(e.clientX-b.left)/b.width*100}% ${(e.clientY-b.top)/b.height*100}%`};z.onclick=()=>z.classList.toggle('in');$$('#zb [data-z]').forEach(b=>b.onclick=()=>{zi=(zi-1+ +b.dataset.z+p.n)%p.n+1;r()})};r();open('#zm')}
+/* collection view */
+const cf={ed:'all',colors:new Set(),size:null,sort:'laris'};
+const SIZES={A:['XS','S','M','L','XL','2XL','3XL'],K:['2','4','6','8','10','12','14']};
+function collection(edv){cf.ed=edv;const T={all:['Semua Baju Melayu','Koleksi D\'Kencana 2027, dewasa dan kanak-kanak, 18 warna.'],A:['Baju Melayu Lelaki','D\'Kencana edisi dewasa, saiz XS hingga 3XL. Slim fit, Cotton Spandex.'],K:['Baju Melayu Kanak-Kanak','D\'Kencana edisi kanak-kanak, saiz 2 hingga 14. Sepadan dengan edisi dewasa.']}[edv];
+ document.title=T[0]+' | RQAL EXCLUSIVE';
+ $('#view').innerHTML=`<div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="#top">Utama</a> / <span>${T[0]}</span></nav><div class="ch"><div><h1>${T[0]}</h1><p>${T[1]}</p></div><label class="sort">Susun <select id="csort"><option value="laris">Paling laris</option><option value="low">Harga: rendah ke tinggi</option><option value="high">Harga: tinggi ke rendah</option><option value="az">Warna: A-Z</option></select></label></div>
+ <div class="filters"><div class="tabs" role="group" aria-label="Edisi">${[['all','Semua'],['A','Dewasa'],['K','Kanak-kanak']].map(([k,l])=>`<a href="#${k==='all'?'semua':k==='A'?'lelaki':'kanak-kanak'}" class="tb" aria-current="${k===edv}">${l}</a>`).join('')}</div>
+ <div class="fl"><span class="kick">Warna</span><div class="cdots">${P.filter(p=>p.ed==='A').map(p=>`<button data-fc="${p.color}" aria-pressed="${cf.colors.has(p.color)}" title="${tc(p.color)}" aria-label="${tc(p.color)}"><img src="${img(p,1)}" alt=""></button>`).join('')}</div></div>
+ ${edv!=='all'?`<div class="fl"><span class="kick">Saiz ada stok</span><div class="sz">${SIZES[edv].map(s=>`<button data-fs="${s}" aria-pressed="${cf.size===s}">${s}</button>`).join('')}</div></div>`:''}
+ <button class="link" id="fclear" style="align-self:center">Kosongkan penapis</button></div>
+ <p class="kick" id="ccount"></p><div class="grid" id="cgrid"></div></div>`;
+ $('#csort').value=cf.sort;$('#csort').onchange=e=>{cf.sort=e.target.value;cgrid()};
+ $$('[data-fc]').forEach(b=>b.onclick=()=>{const c=b.dataset.fc;cf.colors.has(c)?cf.colors.delete(c):cf.colors.add(c);b.setAttribute('aria-pressed',cf.colors.has(c));cgrid()});
+ $$('[data-fs]').forEach(b=>b.onclick=()=>{cf.size=cf.size===b.dataset.fs?null:b.dataset.fs;$$('[data-fs]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.fs===cf.size));cgrid()});
+ $('#fclear').onclick=()=>{cf.colors.clear();cf.size=null;collection(edv)};cgrid()}
+function cgrid(){let L=P.filter(p=>(cf.ed==='all'||p.ed===cf.ed)&&(!cf.colors.size||cf.colors.has(p.color))&&(!cf.size||p.stock[cf.size]>0));
+ L=cf.sort==='laris'?sorted(L):cf.sort==='az'?[...L].sort((a,b)=>a.color.localeCompare(b.color)||(a.ed>b.ed?1:-1)):[...L].sort((a,b)=>(cf.sort==='low'?1:-1)*(a.from-b.from)||rank(a)-rank(b));
+ $('#ccount').textContent=`${L.length} produk`;$('#cgrid').innerHTML=L.map(card).join('')||'<p>Tiada produk sepadan. Cuba kosongkan penapis.</p>'}
+/* product view */
+function product(p){let sel=null,qty=1;const o=other(p);px('ViewContent',{value:p.from,currency:'MYR',content_ids:[String(p.id)],content_type:'product',content_name:name(p)+' '+ed(p)});document.title=`${name(p)} ${ed(p)} | Baju Melayu RQAL EXCLUSIVE`;
+ const sib=P.filter(x=>x.ed===p.ed);const rel=sorted(P.filter(x=>x.ed===p.ed&&x.id!==p.id)).slice(0,4);
+ const ld={"@context":"https://schema.org","@type":"Product",name:`Baju Melayu ${name(p)} ${ed(p)}`,brand:{"@type":"Brand",name:"RQAL EXCLUSIVE"},material:"Cotton Spandex",color:tc(p.color),sku:String(p.id),offers:Object.keys(p.stock).map(s=>({"@type":"Offer",sku:String(p.vid[s]),name:s,price:p.price[s].toFixed(2),priceCurrency:"MYR",availability:p.stock[s]>0?"https://schema.org/PreOrder":"https://schema.org/OutOfStock",url:SITE+'/#p-'+p.id}))};
+ const crumbs={"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Utama"},{"@type":"ListItem",position:2,name:p.ed==='A'?'Baju Melayu Lelaki':'Baju Melayu Kanak-Kanak'},{"@type":"ListItem",position:3,name:name(p)}]};
+ const R=()=>{const wa=`${WA}?text=${encodeURIComponent(`Salam RQAL, saya berminat dengan ${name(p)} ${ed(p)}${sel?' saiz '+sel:''}.`)}`;
+ $('#view').innerHTML=`<div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="#top">Utama</a> / <a href="#${p.ed==='A'?'lelaki':'kanak-kanak'}">${p.ed==='A'?'Baju Melayu Lelaki':'Baju Melayu Kanak-Kanak'}</a> / <span>${name(p)}</span></nav>
+ <div class="pp"><div class="pg2"><div class="pgal" id="pgal">${Array.from({length:p.n},(_,i)=>`<button data-zi="${i+1}" aria-label="Zum foto ${i+1}"><img src="${gimg(p,i+1)}" alt="${name(p)} ${ed(p)} foto ${i+1}" ${i>1?'loading="lazy"':''}></button>`).join('')}</div><div class="pdots" id="pdots">${Array.from({length:p.n},(_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div></div>
+ <div class="pinfo"><div class="badges st">${badges(p)}</div><h1>${name(p)}</h1><div class="kick">${ed(p)} · Koleksi D'Kencana 2027</div><div class="pprice" id="pprice">${sel?money(pr(p,sel)):priceTxt(p)}</div>
+ ${p.id===B1F1?'<div class="giftbox"><b>Beli 1 Percuma 1.</b> Terima sepasang Baju Melayu Raya 2026 percuma, saiz sama, warna rawak.</div>':''}
+ <div class="lbl"><span>Warna: <b style="color:var(--ink);font-weight:500">${tc(p.color)}</b></span></div><div class="cdots big">${sib.map(x=>`<a href="#p-${x.id}" aria-current="${x.id===p.id}" title="${tc(x.color)}" aria-label="${tc(x.color)}"><img src="${img(x,1)}" alt=""></a>`).join('')}</div>
+ <div class="lbl"><span>Saiz${sel?': '+sel:''}</span><button data-chart="${p.ed}">Panduan saiz</button></div><div class="sz">${sizes(p,sel,'data-ps')}</div><div class="stock">${stockMsg(p,sel)||'Saiz yang habis tidak boleh dipilih.'}</div>
+ <div class="row2"><div class="qty"><button data-pq="-1" aria-label="Kurang">−</button><span>${qty}</span><button data-pq="1" aria-label="Tambah">+</button></div><button class="btn dark" id="padd" ${sel?'':'disabled'}>${sel?'Tambah ke troli · '+money(pr(p,sel)*qty):'Pilih saiz'}</button></div>
+ <button class="btn" style="width:100%;margin-top:8px" id="pbuy" ${sel?'':'disabled'}>Beli sekarang</button>
+ <a class="wa2" href="${wa}" target="_blank" rel="noopener">Perlukan bantuan saiz atau tarikh pos? WhatsApp admin</a>
+ <details open><summary>Perincian produk</summary><ul>${SPEC(p).map(s=>`<li>${s}</li>`).join('')}</ul></details>
+ <details><summary>Bahan &amp; warna</summary><p>Cotton Spandex dengan potongan slim fit. Warna mungkin sedikit berbeza daripada foto disebabkan pencahayaan dan tetapan skrin. Ukuran batch ini berbeza daripada batch sebelum ini, sila rujuk panduan saiz.</p></details>
+ <details><summary>Penghantaran</summary><p>Pra-tempahan: tarikh pengeposan belum diumumkan. Dihantar melalui J&amp;T, Isnin hingga Jumaat. Semenanjung RM10, Sabah dan Sarawak RM15 untuk 1 hingga 3 pasang. Lebih 3 pasang: RM20 dan RM30. Lembah Klang biasanya 2 hingga 3 hari bekerja selepas pos.</p></details>
+ <details><summary>Pemulangan &amp; pertukaran</summary><p>Hanya untuk barang rosak, cacat atau salah hantar, dalam 3 hari bekerja selepas diterima. Pertukaran kerana salah saiz atau warna tidak diterima. Barangan promosi tidak boleh ditukar atau dipulangkan.</p></details>
+ </div></div>
+ <section class="match"><div class="mcard"><img src="${img(o,1)}" alt="${name(o)} ${ed(o)}"><div><div class="kick">Lengkapkan sedondon</div><h2>${name(o)} ${ed(o)}</h2><p>Warna sama untuk ${p.ed==='A'?'anak':'ayah'}. ${priceTxt(o)}.</p><div class="act"><a class="btn dark" href="#p-${o.id}">Lihat ${ed(o).toLowerCase()}</a><button class="btn" data-qv="${o.id}">Quick view</button></div></div></div></section>
+ <section style="padding-top:0"><div class="sh"><div><div class="kick">Anda mungkin suka</div><h2>Paling laris ${ed(p).toLowerCase()}</h2></div></div><div class="grid">${rel.map(card).join('')}</div></section></div>
+ <div class="sticky" id="sticky"><div><b>${name(p)}</b><span>${sel?'Saiz '+sel+' · '+money(pr(p,sel)):priceTxt(p)}</span></div><button class="btn dark" id="sadd">${sel?'Tambah':'Pilih saiz'}</button></div>`;
+ let s1=document.getElementById('ld1');if(!s1){s1=document.createElement('script');s1.type='application/ld+json';s1.id='ld1';document.head.appendChild(s1)}s1.textContent=JSON.stringify([ld,crumbs]);
+ $$('[data-ps]').forEach(b=>b.onclick=()=>{sel=b.dataset.ps;qty=Math.min(qty,p.stock[sel]);const y=scrollY;R();scrollTo(0,y)});
+ $$('[data-pq]').forEach(b=>b.onclick=()=>{qty=Math.max(1,Math.min(qty+ +b.dataset.pq,sel?p.stock[sel]:9));const y=scrollY;R();scrollTo(0,y)});
+ $('#padd').onclick=()=>add(p.id,sel,qty);
+ $('#pbuy').onclick=()=>{if(add(p.id,sel,qty,true))checkout()};
+ $('#sadd').onclick=()=>sel?add(p.id,sel,qty):$('.pinfo .sz').scrollIntoView({behavior:'smooth',block:'center'});
+ $$('[data-zi]').forEach(b=>b.onclick=()=>zoom(p,+b.dataset.zi));
+ const g=$('#pgal');g.onscroll=()=>{const i=Math.round(g.scrollLeft/g.clientWidth);$$('#pdots i').forEach((d,j)=>d.classList.toggle('on',i===j))}};
+ R()}
+/* router */
+function route(){const h=location.hash.slice(1);const v=$('#view');let m;
+ if(h==='semua'||h==='lelaki'||h==='kanak-kanak'){collection(h==='semua'?'all':h==='lelaki'?'A':'K')}
+ else if((m=h.match(/^p-(\d+)$/))&&byId(m[1])){product(byId(m[1]))}
+ else if(m=h.match(/^(terima-kasih|bayaran-gagal)-(RQ\d{6}-[A-Z0-9]{5})$/)){orderView(m[1],m[2])}
+ else if(POL[h]){policy(h)}
+ else{document.body.classList.remove('sub');v.hidden=true;$('#top').hidden=false;document.title='RQAL EXCLUSIVE | Baju Melayu Lelaki & Kanak-Kanak';$('#ld1')?.remove();if(h){const t=document.getElementById(h);t?.scrollIntoView()}return}
+ close();$('#top').hidden=true;v.hidden=false;document.body.classList.add('sub');scrollTo(0,0)}
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const t=e.target.closest('[data-qv],[data-qa],[data-w],[data-close],[data-chart],[data-t],[data-cq],[data-rm]');if(!t)return;const d=t.dataset;
+ if(d.qv){e.preventDefault();qv(+d.qv)}
+ else if(d.qa){qv(+d.qa)}
+ else if(d.w){const id=+d.w;wish.has(id)?wish.delete(id):wish.add(id);t.setAttribute('aria-pressed',wish.has(id));save();toast(wish.has(id)?'Disimpan ke senarai hajat':'Dibuang dari senarai hajat')}
+ else if('close' in d){close()}
+ else if(d.chart){e.preventDefault();chart(d.chart)}
+ else if(d.t){filter=d.t;shown=8;grid()}
+ else if(d.cq){const l=cart[+d.cq],p=byId(l.id);l.qty=Math.max(1,Math.min(p.stock[l.size],l.qty+ +d.d));save();drawCart()}
+ else if(d.rm){cart.splice(+d.rm,1);save();drawCart()}});
+$('#scrim').onclick=close;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();const g=$('#qv.on #gal');if(g&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))g.scrollBy({left:g.clientWidth*(e.key==='ArrowRight'?1:-1),behavior:'smooth'});if($('#zm.on')&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))$(`#zb [data-z="${e.key==='ArrowRight'?1:-1}"]`)?.click()});
+$('#burger').onclick=()=>open('#menu');$('#cbtn').onclick=$('#mcbtn').onclick=()=>open('#cart');
+$$('#menu a').forEach(a=>a.addEventListener('click',close));
+const ts=()=>{$('#search').classList.toggle('on');if($('#search').classList.contains('on'))$('#q').focus()};$('#sbtn').onclick=ts;$('#msbtn').onclick=()=>{scrollTo({top:0});if(!$('#search').classList.contains('on'))ts()};
+$('#q').oninput=()=>{const v=$('#q').value.trim().toLowerCase();const r=!v?[]:P.filter(p=>(p.color+' '+ed(p)+' '+(p.ed==='A'?'lelaki dewasa adult ayah':'kanak kids anak budak')).toLowerCase().includes(v)).slice(0,12);$('#sres').innerHTML=r.map(p=>`<a href="#p-${p.id}"><img src="${img(p,1)}" alt="">${name(p)}<br>${ed(p)} · ${priceTxt(p)}</a>`).join('')||(v?'<span class="kick">Tiada padanan.</span>':'')};
+$('#sres').addEventListener('click',e=>{if(e.target.closest('a')){$('#search').classList.remove('on');$('#q').value='';$('#sres').innerHTML=''}});
+$('#morebtn').onclick=()=>{shown+=8;grid()};
+const ann=["Ulang Tahun ke-10 · <b>Beli 1 Percuma 1</b> untuk D'Kencana Powder Blue Dewasa · Pra-tempahan kini dibuka","Penghantaran Semenanjung dari <b>RM10</b> · Sabah &amp; Sarawak dari <b>RM15</b>","Sedondon ayah &amp; anak dalam <b>18 warna</b>"];let ai=0;setInterval(()=>{ai=(ai+1)%ann.length;$('#ann').innerHTML=ann[ai]},5000);
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});$$('.rv').forEach(e=>io.observe(e));
+/* ---- checkout (CHIP via rqal-shop) ---- */
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const STATES=['Johor','Kedah','Kelantan','Kuala Lumpur','Labuan','Melaka','Negeri Sembilan','Pahang','Perak','Perlis','Pulau Pinang','Putrajaya','Sabah','Sarawak','Selangor','Terengganu'];
+const pcs=()=>cart.reduce((a,l)=>a+l.qty,0);
+const shipRM=st=>{if(!st)return null;const e=['Sabah','Sarawak','Labuan'].includes(st);return pcs()>3?(e?30:20):(e?15:10)};
+const px=(ev,data,opt)=>{try{window.fbq&&fbq('track',ev,data,opt)}catch(e){}};
+const cartSub=()=>cart.reduce((a,l)=>a+pr(byId(l.id),l.size)*l.qty,0);
+const cartIds=()=>[...new Set(cart.map(l=>String(l.id)))];
+let cust={};try{cust=JSON.parse(localStorage.getItem('rq_cust')||'{}')}catch(e){}
+(()=>{try{const q=new URLSearchParams(location.search);const u={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(k=>{if(q.get(k))u[k]=q.get(k).slice(0,120)});if(Object.keys(u).length)sessionStorage.setItem('rq_utm',JSON.stringify(u))}catch(e){}})();
+function checkout(){if(!cart.length){toast('Troli anda kosong');return}
+ const f=k=>esc(cust[k]||'');
+ $('#cob').innerHTML=`<button class="x" data-close aria-label="Tutup">×</button><div><div class="kick">Checkout selamat</div><h2>Maklumat penghantaran</h2>
+ <form id="cof" novalidate><div class="cof">
+ <label class="w">Nama penuh<input name="name" autocomplete="name" required maxlength="80" value="${f('name')}"></label>
+ <label>No. telefon<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="01X-XXX XXXX" maxlength="20" value="${f('phone')}"></label>
+ <label>E-mel<input name="email" type="email" autocomplete="email" required maxlength="120" value="${f('email')}"></label>
+ <label class="w">Alamat<textarea name="address" autocomplete="street-address" required maxlength="240">${f('address')}</textarea></label>
+ <label>Poskod<input name="postcode" inputmode="numeric" autocomplete="postal-code" required pattern="\\d{5}" maxlength="5" value="${f('postcode')}"></label>
+ <label>Bandar<input name="city" autocomplete="address-level2" required maxlength="60" value="${f('city')}"></label>
+ <label class="w">Negeri<select name="state" autocomplete="address-level1" required><option value="">Pilih negeri</option>${STATES.map(x=>`<option ${cust.state===x?'selected':''}>${x}</option>`).join('')}</select></label>
+ <label class="w">Nota untuk kami (pilihan)<input name="note" maxlength="300" value="${f('note')}"></label>
+ </div>
+ <div class="coi">${cart.map(l=>{const p=byId(l.id);return `<div><span>${l.qty} × ${name(p)} ${ed(p)}, ${l.size}${p.id===B1F1?' <small style="color:var(--em)">+ hadiah percuma</small>':''}</span><span>${money((pr(p,l.size)*l.qty).toFixed(2))}</span></div>`}).join('')}
+ <div><span>Penghantaran</span><span id="coship">Pilih negeri</span></div>
+ <div style="font-weight:600;font-size:16px"><span>Jumlah</span><span id="cotot">${money(cartSub().toFixed(2))}</span></div></div>
+ <p class="note" style="margin:10px 0">Semua item ialah pra-tempahan. Dengan meneruskan, anda bersetuju dengan <a href="#terma" data-close>terma</a> dan <a href="#pemulangan" data-close>polisi pemulangan</a> kami.</p>
+ <div id="coerr" class="coerr" hidden></div>
+ <button class="btn dark" style="width:100%" id="copay">Teruskan ke pembayaran</button>
+ <p class="note" style="text-align:center">Anda akan dibawa ke halaman CHIP untuk bayar dengan FPX, kad atau e-dompet.</p></form></div>`;
+ const fm=$('#cof');
+ const upd=()=>{const sh=shipRM(fm.state.value);$('#coship').textContent=sh==null?'Pilih negeri':money(sh.toFixed(2));$('#cotot').textContent=money((cartSub()+(sh||0)).toFixed(2))};
+ fm.state.onchange=upd;upd();
+ fm.onsubmit=async e=>{e.preventDefault();const err=$('#coerr');err.hidden=true;
+  const c=Object.fromEntries(new FormData(fm).entries());Object.keys(c).forEach(k=>c[k]=String(c[k]).trim());
+  const bad=(!c.name||c.name.length<2)?'Sila isi nama penuh.':!/^\+?[\d\s-]{9,16}$/.test(c.phone)?'Nombor telefon tidak sah.':!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c.email)?'E-mel tidak sah.':c.address.length<8?'Sila isi alamat penuh.':!/^\d{5}$/.test(c.postcode)?'Poskod mesti 5 digit.':!c.city?'Sila isi bandar.':!c.state?'Sila pilih negeri.':'';
+  if(bad){err.textContent=bad;err.hidden=false;return}
+  cust=c;try{localStorage.setItem('rq_cust',JSON.stringify({...c,note:''}))}catch(_){}
+  const b=$('#copay');b.disabled=true;b.textContent='Menyediakan pembayaran…';
+  let utm=null;try{utm=JSON.parse(sessionStorage.getItem('rq_utm')||'null')}catch(_){}
+  try{const r=await fetch(API+'/checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:cart.map(l=>({variant_id:byId(l.id).vid[l.size],qty:l.qty})),customer:c,utm})});
+   const d=await r.json().catch(()=>({}));
+   if(r.ok&&d.checkout_url){try{localStorage.setItem('rq_last',JSON.stringify({ref:d.ref,value:d.total_sen/100,ids:cartIds(),n:cart.reduce((a,l)=>a+l.qty,0)}))}catch(_){}
+    px('AddPaymentInfo',{value:d.total_sen/100,currency:'MYR',content_ids:cartIds(),content_type:'product'});location.href=d.checkout_url;return}
+   if(r.status===409&&d.variant_id){P.forEach(p=>Object.entries(p.vid).forEach(([s,v])=>{if(v==d.variant_id)p.stock[s]=d.stock}))}
+   err.textContent=(d.error||'Maaf, checkout gagal. Sila cuba lagi.')+(d.ref?` (Rujukan ${d.ref})`:'');
+  }catch(_){err.textContent='Sambungan gagal. Sila semak internet anda dan cuba lagi.'}
+  err.hidden=false;b.disabled=false;b.textContent='Teruskan ke pembayaran'};
+ px('InitiateCheckout',{value:cartSub(),currency:'MYR',num_items:cart.reduce((a,l)=>a+l.qty,0),content_ids:cartIds(),content_type:'product'});
+ open('#co')}
+/* order status view */
+function orderView(kind,ref){const v=$('#view');document.title='Status pesanan | RQAL EXCLUSIVE';
+ const wa=`${WA}?text=${encodeURIComponent('Salam admin, saya ingin bertanya tentang pesanan '+ref)}`;
+ const show=(h,t,extra='')=>{v.innerHTML=`<section class="ostat"><div class="kick">Pesanan</div><h1>${h}</h1><div class="ref">${esc(ref)}</div><p>${t}</p><div class="act">${extra}<a class="btn" href="${wa}" target="_blank" rel="noopener">WhatsApp admin</a></div></section>`};
+ show('Menyemak bayaran…','Sila tunggu sebentar.');
+ let tries=0;const poll=async()=>{let d=null;try{const r=await fetch(API+'/status?ref='+encodeURIComponent(ref));d=await r.json()}catch(_){}
+  if(location.hash.slice(1)!==kind+'-'+ref)return;
+  if(d&&d.status==='paid'){
+   let last={};try{last=JSON.parse(localStorage.getItem('rq_last')||'{}')}catch(_){}
+   if(!localStorage.getItem('rq_px_'+ref)){px('Purchase',{value:d.total_sen/100,currency:'MYR',content_ids:[...new Set(d.items.map(i=>String(i.product_id)))],content_type:'product',num_items:d.items.reduce((a,i)=>a+i.qty,0)},{eventID:ref});try{localStorage.setItem('rq_px_'+ref,'1')}catch(_){}}
+   if(last.ref===ref){cart=[];save();drawCart();localStorage.removeItem('rq_last')}
+   show('Terima kasih!',`Bayaran ${money((d.total_sen/100).toFixed(2))} diterima. Resit dihantar ke e-mel anda. Simpan nombor rujukan ini untuk sebarang pertanyaan tentang pesanan pra-tempahan anda.`,'<a class="btn dark" href="#semua">Terus membeli</a>');return}
+  if(d&&(d.status==='failed'||d.status==='cancelled')){show('Bayaran tidak berjaya','Tiada caj dibuat. Troli anda masih disimpan, jadi anda boleh cuba lagi.','<button class="btn dark" id="retry">Cuba bayar semula</button>');$('#retry').onclick=()=>checkout();return}
+  if(d&&d.error==='not_found'){show('Pesanan tidak dijumpai','Sila semak pautan atau hubungi kami.');return}
+  if(++tries<8){setTimeout(poll,3000);return}
+  if(kind==='bayaran-gagal'){show('Bayaran tidak berjaya','Troli anda masih disimpan, jadi anda boleh cuba lagi.','<button class="btn dark" id="retry">Cuba bayar semula</button>');$('#retry').onclick=()=>checkout();return}
+  show('Bayaran sedang disahkan','Kami belum menerima pengesahan daripada bank. Jika duit anda telah ditolak, pesanan akan disahkan secara automatik. Muat semula halaman ini dalam beberapa minit.')};
+ poll()}
+/* policy pages */
+const POL={
+ penghantaran:['Polisi penghantaran',`<p>Semua Baju Melayu D'Kencana dijual secara pra-tempahan. Tarikh pengeposan akan dimaklumkan oleh admin.</p><h2>Kurier dan kos</h2><ul><li>Dihantar melalui J&amp;T Express, Isnin hingga Jumaat.</li><li>Semenanjung Malaysia: RM10 untuk 1 hingga 3 pasang, RM20 untuk lebih 3 pasang.</li><li>Sabah, Sarawak dan Labuan: RM15 untuk 1 hingga 3 pasang, RM30 untuk lebih 3 pasang.</li><li>Set percuma promosi tidak dikira.</li></ul><h2>Tempoh</h2><p>Lembah Klang biasanya 2 hingga 3 hari bekerja selepas pos. Kawasan lain mungkin mengambil masa lebih lama.</p><h2>Alamat</h2><p>Pastikan alamat dan nombor telefon betul semasa checkout. Kami tidak bertanggungjawab atas kelewatan akibat alamat yang tidak lengkap.</p>`],
+ pemulangan:['Pemulangan &amp; pertukaran',`<ul><li>Pemulangan atau pertukaran hanya untuk barang rosak, cacat atau salah hantar.</li><li>Maklumkan kami di WhatsApp dalam 3 hari bekerja selepas barang diterima, bersama foto barang dan nombor rujukan pesanan.</li><li>Pertukaran kerana salah pilih saiz atau warna tidak diterima. Sila rujuk carta saiz sebelum membeli.</li><li>Barangan promosi, termasuk set percuma Beli 1 Percuma 1, tidak boleh ditukar atau dipulangkan.</li><li>Bayaran balik yang diluluskan dibuat ke kaedah bayaran asal.</li></ul>`],
+ privasi:['Polisi privasi',`<p>RQAL Empire Sdn. Bhd. mengumpul nama, nombor telefon, e-mel dan alamat anda semasa checkout untuk memproses dan menghantar pesanan, serta menghubungi anda tentang pesanan tersebut.</p><h2>Pembayaran</h2><p>Bayaran diproses oleh CHIP. Kami tidak menerima atau menyimpan butiran kad atau perbankan anda.</p><h2>Perkongsian</h2><p>Maklumat penghantaran dikongsi dengan syarikat kurier untuk tujuan penghantaran sahaja. Laman ini menggunakan Meta Pixel untuk mengukur prestasi iklan.</p><h2>Hubungi kami</h2><p>Untuk mengakses atau memadam data anda, e-mel rqalexclusivehq@gmail.com.</p>`],
+ terma:['Terma &amp; syarat',`<ul><li>Laman ini dikendalikan oleh RQAL Empire Sdn. Bhd., Lot 449-23, Jalan Kerdas, Batu 6, 53100 Gombak, Selangor.</li><li>Semua harga dalam Ringgit Malaysia. Kos penghantaran dikira di checkout.</li><li>Pesanan disahkan selepas bayaran diterima. Semua item ialah pra-tempahan.</li><li>Warna sebenar mungkin sedikit berbeza daripada foto disebabkan pencahayaan dan tetapan skrin.</li><li>Promosi Beli 1 Percuma 1 hanya untuk D'Kencana Powder Blue Dewasa. Hadiah ialah set Raya 2026, saiz sama, warna rawak, tertakluk pada stok.</li><li>Pemulangan tertakluk pada <a href="#pemulangan">polisi pemulangan</a>.</li></ul>`]};
+function policy(k){const [t,b]=POL[k];document.title=t.replace('&amp;','&')+' | RQAL EXCLUSIVE';$('#view').innerHTML=`<section class="pol"><div class="kick">Bantuan</div><h1>${t}</h1>${b}<p style="margin-top:30px"><a class="link" href="${WA}" target="_blank" rel="noopener">Ada soalan? WhatsApp admin</a></p></section>`}
+/* live stock */
+fetch(API+'/stock').then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.v)return;const m=new Map(d.v.map(x=>[String(x[0]),x]));
+ P.forEach(p=>{Object.entries(p.vid).forEach(([s,v])=>{const x=m.get(String(v));if(x){p.stock[s]=x[1];p.price[s]=x[2]/100}});p.from=Math.min(...Object.values(p.price))});
+ cart=cart.filter(l=>byId(l.id)&&byId(l.id).stock[l.size]>0).map(l=>({...l,qty:Math.min(l.qty,byId(l.id).stock[l.size])}));save();
+ grid();fam();drawCart();if(/^(semua|lelaki|kanak-kanak)$/.test(location.hash.slice(1)))route()}).catch(()=>{});
+grid();fam();drawCart();route();
+}
+</script>
+</body>
+</html>
