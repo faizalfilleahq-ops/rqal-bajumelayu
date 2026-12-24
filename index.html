@@ -321,7 +321,7 @@ footer a:hover{color:var(--gold)}
 </style>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','1625826261094073');fbq('init','880541486878902');fbq('track','PageView');
+(function(){var ud={};try{var c=JSON.parse(localStorage.getItem('rq_cust')||'{}');if(c.email){var ph=(c.phone||'').replace(/\D/g,'');if(ph.charAt(0)==='0')ph='6'+ph;ud={em:c.email.toLowerCase(),ph:ph,ct:(c.city||'').toLowerCase().replace(/\s+/g,''),st:(c.state||'').toLowerCase().replace(/\s+/g,''),zp:c.postcode||'',country:'my',external_id:c.email.toLowerCase()}}}catch(e){}fbq('init','1625826261094073',ud);fbq('init','880541486878902',ud);})();fbq('track','PageView');
 </script>
 </head>
 <body>
@@ -656,7 +656,9 @@ const px=(ev,data,opt)=>{try{window.fbq&&fbq('track',ev,data,opt)}catch(e){}};
 const cartSub=()=>cart.reduce((a,l)=>a+pr(byId(l.id),l.size)*l.qty,0);
 const cartIds=()=>[...new Set(cart.map(l=>String(l.id)))];
 let cust={};try{cust=JSON.parse(localStorage.getItem('rq_cust')||'{}')}catch(e){}
-(()=>{try{const q=new URLSearchParams(location.search);const u={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(k=>{if(q.get(k))u[k]=q.get(k).slice(0,120)});if(Object.keys(u).length)sessionStorage.setItem('rq_utm',JSON.stringify(u))}catch(e){}})();
+(()=>{try{const q=new URLSearchParams(location.search);const u={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(k=>{if(q.get(k))u[k]=q.get(k).slice(0,120)});if(Object.keys(u).length)sessionStorage.setItem('rq_utm',JSON.stringify(u));const fc=q.get('fbclid');if(fc&&/^[\w-]+$/.test(fc))localStorage.setItem('rq_fbc','fb.1.'+Date.now()+'.'+fc)}catch(e){}})();
+const ck=n=>{const m=document.cookie.match('(?:^|; )'+n+'=([^;]*)');return m?decodeURIComponent(m[1]):''};
+const fbMeta=()=>{let fbc=ck('_fbc');try{fbc=fbc||localStorage.getItem('rq_fbc')||''}catch(_){}return{fbc,fbp:ck('_fbp'),url:location.origin+location.pathname+location.search}};
 function checkout(){if(!cart.length){toast('Troli anda kosong');return}
  const f=k=>esc(cust[k]||'');
  $('#cob').innerHTML=`<button class="x" data-close aria-label="Tutup">×</button><div><div class="kick">Checkout selamat</div><h2>Maklumat penghantaran</h2>
@@ -687,7 +689,7 @@ function checkout(){if(!cart.length){toast('Troli anda kosong');return}
   cust=c;try{localStorage.setItem('rq_cust',JSON.stringify({...c,note:''}))}catch(_){}
   const b=$('#copay');b.disabled=true;b.textContent='Menyediakan pembayaran…';
   let utm=null;try{utm=JSON.parse(sessionStorage.getItem('rq_utm')||'null')}catch(_){}
-  try{const r=await fetch(API+'/checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:cart.map(l=>({variant_id:byId(l.id).vid[l.size],qty:l.qty})),customer:c,utm})});
+  try{const r=await fetch(API+'/checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:cart.map(l=>({variant_id:byId(l.id).vid[l.size],qty:l.qty})),customer:c,utm,meta:fbMeta()})});
    const d=await r.json().catch(()=>({}));
    if(r.ok&&d.checkout_url){try{localStorage.setItem('rq_last',JSON.stringify({ref:d.ref,value:d.total_sen/100,ids:cartIds(),n:cart.reduce((a,l)=>a+l.qty,0)}))}catch(_){}
     px('AddPaymentInfo',{value:d.total_sen/100,currency:'MYR',content_ids:cartIds(),content_type:'product'});location.href=d.checkout_url;return}
